@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+body {
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace;
+            color: white;
+            background: url('earth.jpg') no-repeat center center fixed;
+            width: 100%;
+            
+        }
+ /* NAVBAR */   
+
+ nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: rgba(197, 237, 245, 0.7);
+        }
+
+        .logo {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 12px;
+            transition: 0.3s;
+            border-radius: 5px;
+            font-size: 30px;
+        }
+
+        ul li a:hover {
+            background: #5bc0be;
+            color: black;
+        }
+
+        .center {
+            text-align: center;
+            margin-top: 150px;
+            font-size: 50px;
+/* responsive design  */
+        }
+        @media(max-width:768px) {
+            nav {
+                flex-direction: column;
+            }
+
+        }
+.content {
+    text-align: center;
+}
+
+/* INFO BOX */
+.info {
+    margin-bottom: 20px;
+    font-size: 30px;
+
+}
+
+/* FORM BOX */
+.form-box {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    max-width: 450px;
+    margin: auto;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+/* INPUTS */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #5bc0be;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: white;
+}
+
+/* SUCCESS MESSAGE */
+#msg {
+    display: none;
+    margin-top: 15px;
+    color: rgb(20, 21, 20);
+}
+</style>
+</head>
+
+<body>
+<nav>
+        <div class="logo">Planetarium</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="planets.html">Planets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+<div class="content">
+
+    <h1>Contact Us</h1>
+
+    <div class="info">
+        📍 Location: Big planetarium bristol
+        📞 Phone: +123456789  
+        📧 Email: info@Bigplanetarium.com
+    </div>
+<p style="font-size: 25px; color: #f5efef; font-weight: bold;">
+        Have questions about space or planets?  
+        Apply below to visit our learning center and explore the universe!
+    </p>
+
+    <div class="form-box">
+
+        <h2>Apply to Visit</h2>
+
+        <form onsubmit="return showMessage()">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Why do you want to visit?" rows="4" required></textarea>
+
+            <button type="submit">Apply Now</button>
+        </form>
+
+        <div id="msg">✅ Your application has been submitted!</div>
+
+    </div>
+
+        <footer>
+    <div class="footer-content">
+        <h2>Big planetarium</h2>
+        <p>Exploring the wonders of the universe, one planet at a time.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="planets.html">Planets</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copy">© 2026 Big planetarium All Rights Reserved</p>
+    </div>
+    <!--FOOTER w3shools used-->
+</footer>
+
+<style>
+footer {
+    background: #0b132b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin: auto ;
+    position:fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-content h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 20px
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #5bc0be;
+}
+
+.copy {
+    font-size: 12px;
+    opacity: 0.7;
+}
+</style>
+<script>
+function showMessage() {
+    document.getElementById("msg").style.display = "block";
+    return false; // prevents page reload
+}
+</script>
+</head>

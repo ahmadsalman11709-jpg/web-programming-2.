@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace;
+            color: white;
+            background: url('earth.jpg') no-repeat center center fixed;
+            min-height: 100%;
+            direction:flex;
+            flex-direction: column;
+            width: 100%;
+            
+        }
+        html {
+            height: 100%;
+        }
+
+        /* NAVBAR */
+       nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: rgba(197, 237, 245, 0.7);
+        }
+        .logo {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 12px;
+            transition: 0.3s;
+            border-radius: 5px;
+            font-size: 30px;
+        }
+
+        ul li a:hover {
+            background: #5bc0be;
+            color: black;
+        }
+
+        .center {
+            text-align: center;
+            margin-top: 150px;
+            font-size: 50px;
+        }
+      #h2 {
+            color: #e3e33b;
+            font-size: 60px;
+            
+        }
+      #h1 {
+            color: #e3e33b;
+            font-size: 50px;
+            font-weight: bold;
+        }
+      #ul{
+        color: black;
+        font-size: 35px;
+        font-weight: bold;
+        }
+/* responsive design  */
+    
+        @media(max-width:768px) {
+            nav {
+                flex-direction: column;
+            }
+
+            ul {
+                flex-direction: column;
+                width: 100%;
+            }
+        }
+/* images  ai used */
+
+         .space-images {
+            display: flex;
+            justify-content: center;
+            gap: 100px;
+            margin-top: 50px;
+        }
+
+        .space-images img {
+            width: 700px;
+            height: 400px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .space-images img:hover {
+            transform: scale(1.25);
+        }
+
+        </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo"> Big Planetarium</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="planets.html">Planets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="center">
+        <h1>Welcome to space</h1>
+        <p>Lets learn about the milky way and the planets </p>
+        <p id="h1">The Milky Way is a vast spiral galaxy that contains billions of stars, planets, clouds of gas, and cosmic
+            dust, all bound together by gravity. Our solar system, including Earth, is located in one of its outer arms.
+            At its center lies a supermassive black hole, making it one of the most fascinating structures in the
+            universe. Although it is incredibly large, it is just one of many galaxies in space. To learn more about the
+            planets in our solar system and their unique characteristics, visit the Planets page.</p>
+        <h2 id="h2">Fun Facts about the Milky Way</h2>
+        <ul id="ul">
+            <li>The Milky Way contains over 100 billion stars.</li>
+            <li>It takes about 225 million years for our Sun to complete one orbit around the galaxy.</li>
+            <li>The galaxy is so big that light takes around 100,000 years to travel across it.</li>
+            <li>We cannot see the full shape of the Milky Way from Earth because we are inside it.</li>
+            <li>There is a supermassive black hole at the center called Sagittarius A*.</li>
+        </ul>
+    </div>
+    <div class="space-images">
+
+        <img src="glaxy.jpg" id="my">
+        <img src="galaxy.jpg" id="my1">
+        <img src="system.jpg" id="my2">
+    </div>
+        <footer>
+    <div class="footer-content">
+        <h2>Big planetarium</h2>
+        <p>Exploring the wonders of the universe, one planet at a time.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="planets.html">Planets</a>
+            <a href="contact.html">Contact</a>
+        </div>
+<p class="copy">© 2026 Big planetarium All Rights Reserved</p>
+    </div>
+    <!--FOOTER w3shools used-->
+</footer>
+
+<style>
+footer {
+    background: #0b132b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: auto
+}
+
+.footer-content h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 20px
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #5bc0be;
+}
+
+.copy {
+    font-size: 12px;
+    opacity: 0.7;
+}
+</style>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planets</title>
+
+<style>
+body {
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace;
+            color: white;
+            background: url('earth.jpg') no-repeat center center fixed;
+            min-height: 100%;
+            display:flex;
+            flex-direction: column;
+            width: 100%;
+        }
+        html {
+            height: 100%;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: rgba(197, 237, 245, 0.7);
+        }
+
+        .logo {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 12px;
+            transition: 0.3s;
+            border-radius: 5px;
+            font-size: 30px;
+        }
+
+        ul li a:hover {
+            background: #5bc0be;
+            color: black;
+        }
+
+        .center {
+            text-align: center;
+            margin-top: 150px;
+            font-size: 50px;
+        }
+
+
+        @media(max-width:768px) {
+            nav {
+                flex-direction: column;
+            }
+
+            ul {
+                flex-direction: column;
+                width: 100%;
+            }
+        }
+/* GRID */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s;
+    backdrop-filter: blur(5px);
+}
+
+/* IMAGE */
+.card img {
+    width: 120px;
+    border-radius: 50%;
+}
+
+/* TEXT */
+.card p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* HOVER GLOW */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #5bc0be;
+}
+
+/* LINK RESET */
+a {
+    text-decoration: none;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+        <div class="logo"> Big Planetarium</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="planets.html">Planets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+<div class="container">
+
+    <a href="mercury.html">
+        <div class="card">
+            <img src="mercury.jpg">
+            <p>Mercury</p>
+        </div>
+    </a>
+
+    <a href="venus.html">
+        <div class="card">
+            <img src="venus.jpg">
+            <p>Venus</p>
+        </div>
+    </a>
+
+    <a href="earth.html">
+        <div class="card">
+            <img src="earth (2).jpg">   
+            <p>Earth</p>
+        </div>
+    </a>
+
+    <a href="mars.html">
+        <div class="card">
+            <img src="mars.jpg">
+            <p>Mars</p>
+        </div>
+    </a>
+
+    <a href="jupiter.html">
+        <div class="card">
+            <img src="jupiter.jpg">
+            <p>Jupiter</p>
+        </div>
+    </a>
+
+    <a href="saturn.html">
+        <div class="card">
+            <img src="saturn.jpg">
+            <p>Saturn</p>
+        </div>
+    </a>
+
+    <a href="uranus.html">
+        <div class="card">
+            <img src="uranus.jpg">
+            <p>Uranus</p>
+        </div>
+    </a>
+
+    <a href="neptune.html">
+        <div class="card">
+            <img src="neptune.jpg">
+            <p>Neptune</p>
+        </div>
+    </a>
+
+</div>
+<footer>
+    <div class="footer-content">
+        <h2>Big Planetarium</h2>
+        <p>Exploring the wonders of the universe, one planet at a time.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="planets.html">Planets</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copy">© 2026 Big Planetarium All Rights Reserved</p>
+    </div>
+    <!--FOOTER w3shools used-->
+</footer>
+
+<style>
+footer {
+    background: #0b132b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: auto
+}
+
+.footer-content h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 20px
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #5bc0be;
+}
+
+.copy {
+    font-size: 12px;
+    opacity: 0.7;
+}
+</style>
+
+</body>
+</html>

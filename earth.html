@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            color: white;
+            background: black;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        /* ⭐ MOVING STARS ai used */
+        body::before {
+            content: "";
+            position: fixed;
+            width: 200%;
+            height: 200%;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            animation: moveStars 60s linear infinite;
+            z-index: -2;
+        }
+  
+        @keyframes moveStars {
+            from {
+                transform: translate(0, 0);
+            }
+
+            to {
+                transform: translate(-500px, -500px);
+            }
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 40px;
+            background: rgba(0, 0, 0, 0.7);
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: #5bc0be;
+        }
+
+        /* MAIN */
+        .container {
+            text-align: center;
+            padding: 40px;
+        }
+
+        /* PLANET IMAGE */
+        .planet {
+            width: 250px;
+            border-radius: 50%;
+            margin: 20px 0;
+            box-shadow: 0 0 20px rgb(53, 237, 2);
+        }
+
+        /* TEXT */
+        .container p {
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.6;
+            font-size: 25px;
+        }
+
+        /* FACTS BOX */
+        .facts {
+            margin: 30px auto;
+            max-width: 500px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            text-align: left;
+            font-size: 25px;
+        }
+
+        .facts h2 {
+            text-align: center;
+        }
+
+        .facts ul {
+            padding-left: 20px;
+        }
+
+        .facts li {
+            margin: 10px 0;
+        }
+
+        /* VIDEO */
+        .video-section {
+            margin-top: 40px;
+        }
+
+        .video-section iframe {
+            width: 80%;
+            max-width: 600px;
+            height: 340px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        /* BUTTON */
+        .back {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background: #5bc0be;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .back:hover {
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div>Big Planetarium</div>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="planets.html">Planets</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <h1>Earth</h1>
+
+        <img src="earth_PNG39.png" alt="Earth" class="planet">
+
+        <p>
+            Earth is the third and the only known planet that supports life. It has water in liquid form, a protective atmosphere, and
+            a balanced climate that allows living organisms to survive.
+        </p>
+
+        <div class="facts">
+            <h2>Fun Facts</h2>
+            <ul>
+                <li>71% of Earth is covered in water</li>
+                <li>Only planet known to support life</li>
+                <li>Has one natural satellite (the Moon)</li>
+                <li>Earth rotates once every 24 hours</li>
+            </ul>
+        </div>
+
+        <!-- VIDEO -->
+        <div class="video-section">
+            <h2>🎬 Find out more</h2>
+            <iframe 
+    src="https://www.youtube.com/embed/HCDVN7DCzYE?"
+    allowfullscreen>
+</iframe>
+        </div>
+
+        <a href="planets.html" class="back">← Back to Planets</a>
+
+    </div>
+
+</body>
+
+</html>
